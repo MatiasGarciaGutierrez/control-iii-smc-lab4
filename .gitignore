@@ -1,0 +1,19 @@
+.DS_Store
+classes/
+slprj/
+*.slxc
+*.slx.autosave
+*.asv
+results/
+
+# LaTeX build files
+report/*.aux
+report/*.log
+
+*.zip
+*.autosave
+codegen/
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+context/*.pdf
