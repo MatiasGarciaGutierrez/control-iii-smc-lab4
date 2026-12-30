@@ -14,3 +14,12 @@ Atenea lists this assignment as **Computer Room V**. The deadline is 31 December
 Keep shared MATLAB functions in `matlab/`, generated data in `results/` and selected figures in `report/images/`. See the [report build instructions](report/README.md).
 
 Course PDFs stay local. Save the handout in `context/` and the lecture slides in `classes/`.
+
+## Reproduce the results
+
+From the repository root in MATLAB, run
+
+    run('Q6Simulation/buck.m')
+    run('Q7Simulation/boost.m')
+
+Both scripts check continuous conduction and verify that the final millisecond averages are within 0.5% of the predicted values. They regenerate the figures in `report/images/`. See the [completed report](report/lab4_report.pdf).

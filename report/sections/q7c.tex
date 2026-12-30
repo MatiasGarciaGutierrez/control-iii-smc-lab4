@@ -1,2 +1,10 @@
-\answer{(c)}
-% Boost converter
+\answer{(c)} During sliding, $i_L=I_{\rm ref}$ and $1-u_{\rm eq}=V_{\rm in}/v_C$. Hence
+\[
+ \dot v_C=\frac{1}{C}\left(\frac{V_{\rm in}I_{\rm ref}}{v_C}-\frac{v_C}{R}\right)
+ =\frac{RV_{\rm in}I_{\rm ref}-v_C^2}{RCv_C}.
+\]
+The voltage rises below the positive equilibrium and falls above it. Setting $\dot v_C=0$ gives
+\[
+ \boxed{V_C^*=\sqrt{RV_{\rm in}I_{\rm ref}}=\sqrt{20\cdot12\cdot2.4}\,\mathrm{V}=24\,\mathrm{V}},
+ \qquad u_{\rm eq}^*=1-\frac{12}{24}=0.5.
+\]

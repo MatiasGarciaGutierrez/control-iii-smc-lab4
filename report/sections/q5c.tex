@@ -1,2 +1,11 @@
-\answer{(c)}
-% Nonlinear tracking
+\answer{(c)} Restoring the disturbance gives $\dot\sigma=-k\sigma-\varepsilon\operatorname{sgn}(\sigma)+d(t)$.
+Since $|d(t)|\leq2$,
+\[
+ \sigma\dot\sigma
+ \leq -k\sigma^2-(\varepsilon-2)|\sigma|.
+\]
+Thus $\boxed{\varepsilon\geq2}$ guarantees $\sigma\dot\sigma<0$ for every $\sigma\ne0$.
+For $\varepsilon<2$, taking $d=2$ and $0<\sigma<(2-\varepsilon)/k$ gives $\dot\sigma>0$.
+
+At $\varepsilon=2$, the worst case gives $\dot\sigma=-k\sigma$, so convergence can be asymptotic.
+Choose $\varepsilon>2$ to guarantee finite-time reaching.

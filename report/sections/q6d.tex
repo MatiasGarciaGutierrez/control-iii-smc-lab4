@@ -1,2 +1,9 @@
-\answer{(d)}
-% Buck converter
+\answer{(d)} On the surface, $\dot v_C=-c(v_C-V_{\rm ref})$, so the voltage approaches $12\,\mathrm{V}$
+with a $1\,\mathrm{ms}$ time constant. The MATLAB simulation starts at $0.6\,\mathrm{A}$ and $6\,\mathrm{V}$ and holds each switch command for $1\,\mu\mathrm{s}$.
+
+\medskip
+\includegraphics[width=\linewidth]{buck.png}
+\reportcaption{Buck response (top) and final 20 $\mu$s (bottom). Dashed lines mark equilibrium values.}
+
+Over the last millisecond, the averages were \textbf{12.004 V} and $1.199\,\mathrm{A}$.
+The measured duty ratio was 50\%, as predicted.

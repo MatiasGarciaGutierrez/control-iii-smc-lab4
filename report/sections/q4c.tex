@@ -1,2 +1,14 @@
-\answer{(c)}
-% Chattering and boundary layers
+\answer{(c)} Inside the layer, a constant disturbance $d_0$ gives
+\[
+ \dot\sigma=-\frac{k}{\phi}\sigma+d_0
+ \quad\Longrightarrow\quad
+ \boxed{\sigma_\infty=\frac{\phi d_0}{k}}.
+\]
+Since $|d_0|<k$, the equilibrium lies inside the layer. From any time $t_0$ in the layer,
+\[
+ \sigma(t)=\sigma_\infty+
+ (\sigma(t_0)-\sigma_\infty)e^{-k(t-t_0)/\phi}.
+\]
+A wider layer reduces the switching slope $k/\phi$ and smooths the control.
+It also increases the time constant $\phi/k$ and the residual error $\phi|d_0|/k$ for $d_0\ne0$.
+Since $\dot x_1=\sigma-x_1$, the position settles at $x_{1,\infty}=\sigma_\infty$.

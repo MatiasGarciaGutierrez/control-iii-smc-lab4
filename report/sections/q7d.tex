@@ -1,2 +1,9 @@
-\answer{(d)}
-% Boost converter
+\answer{(d)} The MATLAB simulation starts at $1.2\,\mathrm{A}$ and $16\,\mathrm{V}$ and updates the switch every $1\,\mu\mathrm{s}$.
+Initially $u=1$, so the capacitor supplies the load and its voltage dips as the current rises to $2.4\,\mathrm{A}$.
+
+\medskip
+\includegraphics[width=\linewidth]{boost.png}
+\reportcaption{Boost response (top) and final 20 $\mu$s (bottom). Dashed lines mark equilibrium values.}
+
+The minimum voltage was $15.29\,\mathrm{V}$, above the $12\,\mathrm{V}$ supply.
+Over the last millisecond, the averages were \textbf{2.402 A} and $23.997\,\mathrm{V}$ with a 50\% duty ratio.

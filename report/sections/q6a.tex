@@ -1,2 +1,16 @@
-\answer{(a)}
-% Buck converter
+\answer{(a)} Differentiate $\sigma=c(v_C-V_{\rm ref})+\dot v_C$ and substitute the circuit equations.
+\[
+ \begin{aligned}
+ \dot\sigma
+ &=c\dot v_C+\frac{1}{C}\left(\dot i_L-\frac{\dot v_C}{R}\right)\\
+ &=\frac{c-1/(RC)}{C}\left(i_L-\frac{v_C}{R}\right)
+   +\frac{uV_{\rm in}-v_C}{LC}.
+ \end{aligned}
+\]
+Setting $\dot\sigma=0$ gives
+\[
+ \boxed{u_{\rm eq}=
+ \frac{v_C-L\big(c-1/(RC)\big)(i_L-v_C/R)}{V_{\rm in}}}.
+\]
+Here $c=1/(RC)=1000\,\mathrm{s}^{-1}$, so $u_{\rm eq}=v_C/V_{\rm in}$ and
+$\sigma=(i_L-V_{\rm ref}/R)/C$. The switch therefore regulates the current to $1.2\,\mathrm{A}$.
